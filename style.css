@@ -1,0 +1,81 @@
+/* Page basic style */
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Main heading */
+h1 {
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Section headings */
+h2 {
+  color: #34495e;
+  margin-top: 30px;
+}
+
+/* Paragraph text */
+p {
+  color: #555;
+  font-size: 16px;
+}
+
+/* Lists */
+ul, ol {
+  margin-left: 40px;
+}
+
+/* Table */
+table {
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 10px;
+}
+
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+ul li, ol li {
+  margin-bottom: 6px;
+}
+
+table {
+  width: 100%;
+  background-color: white;
+}
+
+th {
+  background-color: #eaeaea;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 24px;
+    text-align: left;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+}
+
